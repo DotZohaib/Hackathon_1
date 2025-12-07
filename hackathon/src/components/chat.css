@@ -1,0 +1,336 @@
+/* ================================================================
+   QUANTUM CHATBOT WIDGET - MODERN UI
+   Bottom-right floating chatbot with quantum-inspired design
+   ================================================================ */
+
+/* Chat Container - Bottom Right Position */
+.chat-container {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  z-index: 9999;
+  font-family: "Inter", -apple-system, sans-serif;
+}
+
+/* Chat Toggle Button - Quantum Styled */
+.chat-button {
+  background: linear-gradient(135deg, #6600cc 0%, #00d4ff 100%);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 16px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 8px 25px rgba(102, 0, 204, 0.4);
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  animation: quantumGlow 3s ease-in-out infinite;
+}
+
+.chat-button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 12px 35px rgba(0, 212, 255, 0.6);
+}
+
+.chat-button:active {
+  transform: translateY(-1px) scale(1.02);
+}
+
+/* Chat Box - Modern Card Design */
+.chat-box {
+  position: absolute;
+  bottom: 80px;
+  right: 0;
+  width: 380px;
+  max-width: 90vw;
+  height: 550px;
+  background: rgba(26, 0, 51, 0.95);
+  backdrop-filter: blur(20px);
+  border: 2px solid rgba(0, 212, 255, 0.3);
+  border-radius: 20px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.5), 0 0 30px rgba(102, 0, 204, 0.3);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes quantumGlow {
+  0%,
+  100% {
+    box-shadow: 0 8px 25px rgba(102, 0, 204, 0.4);
+  }
+  50% {
+    box-shadow: 0 8px 35px rgba(0, 212, 255, 0.6);
+  }
+}
+
+/* Chat Header */
+.chat-header {
+  background: linear-gradient(135deg, #6600cc, #00d4ff);
+  color: white;
+  padding: 20px;
+  font-weight: 700;
+  font-size: 18px;
+  border-bottom: 2px solid rgba(0, 212, 255, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.chat-header strong {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.chat-header strong::before {
+  content: "🤖";
+  font-size: 24px;
+}
+
+/* Chat Body - Messages Container */
+.chat-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  background: linear-gradient(180deg, #0a0015 0%, #1a0033 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Custom Scrollbar */
+.chat-body::-webkit-scrollbar {
+  width: 8px;
+}
+
+.chat-body::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+}
+
+.chat-body::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #6600cc, #00d4ff);
+  border-radius: 10px;
+}
+
+.chat-body::-webkit-scrollbar-thumb:hover {
+  background: #9933ff;
+}
+
+/* Message Bubbles */
+.bubble {
+  max-width: 75%;
+  padding: 12px 16px;
+  border-radius: 18px;
+  font-size: 14px;
+  line-height: 1.5;
+  word-wrap: break-word;
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* User Message - Right Side */
+.bubble.user {
+  align-self: flex-end;
+  background: linear-gradient(135deg, #6600cc, #9933ff);
+  color: white;
+  border-bottom-right-radius: 4px;
+  box-shadow: 0 4px 15px rgba(102, 0, 204, 0.3);
+}
+
+/* Bot Message - Left Side */
+.bubble.bot {
+  align-self: flex-start;
+  background: rgba(0, 212, 255, 0.15);
+  color: #e6e6ff;
+  border: 1px solid rgba(0, 212, 255, 0.3);
+  border-bottom-left-radius: 4px;
+  box-shadow: 0 4px 15px rgba(0, 212, 255, 0.2);
+}
+
+.bubble.bot em {
+  color: #00ffcc;
+  font-style: normal;
+}
+
+/* Chat Input Area */
+.chat-input {
+  display: flex;
+  gap: 10px;
+  padding: 18px;
+  background: rgba(10, 0, 21, 0.95);
+  border-top: 2px solid rgba(0, 212, 255, 0.2);
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 12px 16px;
+  border: 2px solid rgba(0, 212, 255, 0.3);
+  border-radius: 25px;
+  background: rgba(26, 0, 51, 0.8);
+  color: #e6e6ff;
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.chat-input input::placeholder {
+  color: #8888cc;
+}
+
+.chat-input input:focus {
+  border-color: #00d4ff;
+  background: rgba(26, 0, 51, 1);
+  box-shadow: 0 0 15px rgba(0, 212, 255, 0.3);
+}
+
+.chat-input input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Send Button */
+.chat-input button {
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #6600cc, #00d4ff);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 212, 255, 0.3);
+}
+
+.chat-input button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 212, 255, 0.5);
+}
+
+.chat-input button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.chat-input button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Responsive Design - Mobile */
+@media (max-width: 768px) {
+  .chat-container {
+    bottom: 15px;
+    right: 15px;
+  }
+
+  .chat-box {
+    width: 320px;
+    height: 500px;
+    bottom: 70px;
+  }
+
+  .chat-button {
+    padding: 14px 24px;
+    font-size: 14px;
+  }
+
+  .chat-header {
+    padding: 16px;
+    font-size: 16px;
+  }
+
+  .chat-body {
+    padding: 15px;
+  }
+
+  .bubble {
+    font-size: 13px;
+    max-width: 80%;
+  }
+
+  .chat-input {
+    padding: 15px;
+  }
+
+  .chat-input input {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+
+  .chat-input button {
+    padding: 10px 20px;
+    font-size: 13px;
+  }
+}
+
+/* Extra Small Screens */
+@media (max-width: 480px) {
+  .chat-box {
+    width: calc(100vw - 30px);
+    height: 450px;
+    right: 15px;
+  }
+}
+
+/* Loading Animation */
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.bubble.bot em {
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* Quantum Particle Effect on Button */
+.chat-button::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(0, 212, 255, 0.3), transparent 70%);
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  border-radius: 50px;
+  pointer-events: none;
+}
+
+.chat-button:hover::before {
+  opacity: 1;
+}

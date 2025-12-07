@@ -1,0 +1,23 @@
+{
+  "id": "intro",
+  "title": "Quantum Computing Fundamentals Textbook",
+  "description": "A comprehensive Docusaurus-powered curriculum for quantum computing, quantum algorithms, quantum hardware, and quantum programming",
+  "source": "@site/docs/intro.md",
+  "sourceDirName": ".",
+  "slug": "/intro",
+  "permalink": "/docs/intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/intro.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Quantum Computing Fundamentals Textbook",
+    "description": "A comprehensive Docusaurus-powered curriculum for quantum computing, quantum algorithms, quantum hardware, and quantum programming"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Quantum Computing Resources",
+    "permalink": "/docs/appendix/resources"
+  }
+}

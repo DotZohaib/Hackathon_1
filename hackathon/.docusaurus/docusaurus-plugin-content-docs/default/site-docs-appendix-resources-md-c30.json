@@ -1,0 +1,26 @@
+{
+  "id": "appendix/resources",
+  "title": "Quantum Computing Resources",
+  "description": "🚀 Getting Started",
+  "source": "@site/docs/appendix/resources.md",
+  "sourceDirName": "appendix",
+  "slug": "/appendix/resources",
+  "permalink": "/docs/appendix/resources",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/appendix/resources.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Quantum Computing Resources"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "References & Further Reading",
+    "permalink": "/docs/appendix/references"
+  },
+  "next": {
+    "title": "Quantum Computing Fundamentals Textbook",
+    "permalink": "/docs/intro"
+  }
+}
